@@ -7,13 +7,13 @@ variable "resource_group_location" {
 variable "resource_group_name" {
   type        = string
   description = "Nome do Resource Group"
-  default     = "rg-webapp-fiap"
+  default     = "rg-webapp-fiap-bruno"
 }
 
 variable "vault_name" {
   type        = string
   description = "The name of the key vault to be created. The value will be randomly generated if blank."
-  default     = "kv-webapp-fiap"
+  default     = "kv-webapp-fiap-bruno"
 }
 
 variable "db_password" {
@@ -42,7 +42,7 @@ variable "sku_name" {
 variable "postgresql_name" {
   type        = string
   description = "Nome do servidor PostgreSQL"
-  default     = "postgres-webapp"
+  default     = "postgres-webapp-bruno"
 }
 
 variable "postgresql_admin" {
@@ -72,7 +72,7 @@ variable "postgresql_database" {
 variable "mysql_name" {
   type        = string
   description = "Nome do servidor MySQL"
-  default     = "mysql-webapp-pf0807"
+  default     = "mysql-webapp-bruno"
 }
 
 variable "mysql_admin" {
@@ -96,13 +96,13 @@ variable "mysql_version" {
 variable "mysql_database" {
   type        = string
   description = "Nome do banco de dados MySQL"
-  default     = "mywebappdb"
+  default     = "mywebappdbbruno"
 }
 
 variable "webapp_name" {
   type        = string
   description = "Nome do WebApp"
-  default     = "WebApp-lojavirtual"
+  default     = "WebApp-lojavirtual-bruno"
 }
 
 variable "webapp_plan" {
